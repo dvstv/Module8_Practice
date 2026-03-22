@@ -1,0 +1,14 @@
+/Users/dasta/Module8_Practice/bin/Debug/net10.0/Module8_Practice
+/Users/dasta/Module8_Practice/bin/Debug/net10.0/Module8_Practice.deps.json
+/Users/dasta/Module8_Practice/bin/Debug/net10.0/Module8_Practice.runtimeconfig.json
+/Users/dasta/Module8_Practice/bin/Debug/net10.0/Module8_Practice.dll
+/Users/dasta/Module8_Practice/bin/Debug/net10.0/Module8_Practice.pdb
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.AssemblyInfoInputs.cache
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.AssemblyInfo.cs
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.csproj.CoreCompileInputs.cache
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.dll
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/refint/Module8_Practice.dll
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.pdb
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/Module8_Practice.genruntimeconfig.cache
+/Users/dasta/Module8_Practice/obj/Debug/net10.0/ref/Module8_Practice.dll
